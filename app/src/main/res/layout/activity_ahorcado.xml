@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Juego de Ahorcado"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tvIntentos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Intentos restantes: 6"
+        android:textSize="18sp"
+        android:textColor="@color/error"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvPalabraOculta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="_ _ _ _ _"
+        android:textSize="36sp"
+        android:letterSpacing="0.2"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"
+        android:textColor="@color/text_primary"/>
+
+    <EditText
+        android:id="@+id/etLetra"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="L"
+        android:inputType="textCapCharacters"
+        android:maxLength="1"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="@drawable/rounded_background"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnProbarLetra"
+        style="@style/ButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Probar Letra"
+        android:backgroundTint="@color/primary"/>
+
+    <TextView
+        android:id="@+id/tvLetrasUsadas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Letras usadas: "
+        android:layout_marginTop="20dp"
+        android:textColor="@color/text_secondary"/>
+
+    <Button
+        android:id="@+id/btnReiniciar"
+        style="@style/ButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reiniciar Juego"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="@color/text_secondary"
+        android:visibility="gone"/>
+
+</LinearLayout>

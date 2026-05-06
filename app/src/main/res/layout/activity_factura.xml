@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Programa de Factura"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Cabecera de tabla simulada -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:text="Producto" android:textStyle="bold"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Cant." android:textStyle="bold" android:gravity="center"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Precio" android:textStyle="bold" android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- Filas de productos (5) -->
+        <LinearLayout android:id="@+id/row1" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <EditText android:id="@+id/etProd1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="P1" android:inputType="text"/>
+            <EditText android:id="@+id/etCant1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="number" android:gravity="center"/>
+            <EditText android:id="@+id/etPrec1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0.00" android:inputType="numberDecimal" android:gravity="center"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/row2" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <EditText android:id="@+id/etProd2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="P2" android:inputType="text"/>
+            <EditText android:id="@+id/etCant2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="number" android:gravity="center"/>
+            <EditText android:id="@+id/etPrec2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0.00" android:inputType="numberDecimal" android:gravity="center"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/row3" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <EditText android:id="@+id/etProd3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="P3" android:inputType="text"/>
+            <EditText android:id="@+id/etCant3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="number" android:gravity="center"/>
+            <EditText android:id="@+id/etPrec3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0.00" android:inputType="numberDecimal" android:gravity="center"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/row4" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <EditText android:id="@+id/etProd4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="P4" android:inputType="text"/>
+            <EditText android:id="@+id/etCant4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="number" android:gravity="center"/>
+            <EditText android:id="@+id/etPrec4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0.00" android:inputType="numberDecimal" android:gravity="center"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/row5" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="20dp">
+            <EditText android:id="@+id/etProd5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:hint="P5" android:inputType="text"/>
+            <EditText android:id="@+id/etCant5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="number" android:gravity="center"/>
+            <EditText android:id="@+id/etPrec5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0.00" android:inputType="numberDecimal" android:gravity="center"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCalcularFactura"
+            style="@style/ButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Generar Factura"
+            android:backgroundTint="@color/primary"/>
+
+        <!-- Resultados -->
+        <LinearLayout
+            android:id="@+id/layoutResultados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/rounded_background"
+            android:layout_marginTop="20dp"
+            android:visibility="gone">
+
+            <TextView android:id="@+id/tvSubtotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Subtotal: Q0.00" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvDescuento" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Descuento (10%): Q0.00" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvIva" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IVA (12%): Q0.00" android:textSize="16sp"/>
+            <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Final: Q0.00" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/primary" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
